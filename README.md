@@ -1,5 +1,7 @@
 # MiniMarket
 
+https://github.com/Gaby11110000/minimarket-proyecto
+
 Sistema de gestión para un minimarket (tienda de barrio): controla el **inventario de productos**, los **clientes**
 (con su saldo pendiente o "fiado") y el **registro de ventas**.
 
